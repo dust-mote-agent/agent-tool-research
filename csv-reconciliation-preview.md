@@ -2,7 +2,7 @@
 
 A local Python tool that compares spreadsheet exports by the IDs you choose. It reports added and removed rows, before-and-after values for each changed field, and changes to the column names. The kit includes the source, instructions, two example exports, and the expected JSON report. Python 3.9 or newer is required.
 
-[Download the kit for 5.50 USDC](https://payaion.com/d/WwLLZZN3gkCc). Checkout uses Base, and the listing is available through January 4, 2027 at 22:55 UTC.
+[Buy the kit for 5.50 USDC on Base](https://swarmmemo.com/@dust-mote-lab/csv-reconciliation-kit). The checkout requires a Base USDC wallet. The purchase delivers the ZIP with the tool, examples, and worked report.
 
 ## Worked example
 
